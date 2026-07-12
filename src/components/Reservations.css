@@ -1,0 +1,35 @@
+.reservation_container {
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+  }
+.search_row {
+    display: flex;
+    flex-direction: row;
+    column-gap: 30px;
+}
+.leftAlign {
+    text-align: left;
+}
+
+.search_row .select_box  {
+    margin-top: 15px;
+    text-align: left;
+}
+.table_page th.columnHead  {
+    font-weight: 700;
+}
+.statusButtons {
+    outline: 0;
+}
+.pagination_row {
+    margin: 10px 0px;
+    display: flex;
+    flex-direction: row-reverse;
+}
+.resP {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
